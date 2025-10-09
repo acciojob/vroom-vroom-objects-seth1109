@@ -1,7 +1,11 @@
 // Complete the js code
 function Car(make, model) {}
 
-function SportsCar(make, model, topSpeed) {}
+function SportsCar(make, model, topSpeed) {
+  function.get topSpeed;
+
+	
+}
 
 // Do not change the code below
 window.Car = Car;
